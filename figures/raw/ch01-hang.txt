@@ -1,0 +1,1 @@
+QUESTION 'Close Project': ['This project includes one or more temporary layers. These layers are not permanently saved and their contents will be lost. Are you sure you want to proceed?'] buttons ['&Yes', 'Cancel']
