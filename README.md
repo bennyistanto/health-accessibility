@@ -1,5 +1,10 @@
 # QGIS Intermediate: Health Accessibility
 
+<!-- working-repo -->
+> This is the working repository. The published version is rendered at <https://osgeo.id/health-accessibility/en/>
+> from the source at <https://github.com/osgeoid/health-accessibility>, where issues and pull requests go.
+<!-- /working-repo -->
+
 A tutorial by [OSGeo Indonesia](https://osgeo.id/): an intermediate course in QGIS, end to end, on one real question.
 **Who on Sumba lives too far from a puskesmas or a hospital, in the dry season and in the rainy season, and where
 would one more puskesmas help most?** The reader measures travel time on roads, on foot and both together, counts

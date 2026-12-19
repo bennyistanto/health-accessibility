@@ -1,5 +1,10 @@
 # QGIS Menengah: Aksesibilitas Kesehatan
 
+<!-- working-repo -->
+> Ini adalah repositori kerja. Versi terbitnya dirender di <https://osgeo.id/health-accessibility/id/> dari sumber di
+> <https://github.com/osgeoid/health-accessibility>, tempat issue dan pull request diajukan.
+<!-- /working-repo -->
+
 Tutorial dari [OSGeo Indonesia](https://osgeo.id/): kursus QGIS tingkat menengah, dari awal sampai akhir, tentang
 satu pertanyaan nyata. **Siapa di Sumba yang tinggal terlalu jauh dari puskesmas atau rumah sakit, pada musim
 kemarau dan musim hujan, dan di mana satu puskesmas tambahan paling membantu?** Pembaca mengukur waktu tempuh lewat
